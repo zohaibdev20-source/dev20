@@ -1,0 +1,530 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Header Section Start */
+
+
+.header {
+    background-color:blue;
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo img {
+    width: 170px;
+}
+.header .list ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500px;
+    font-size: 16px;
+}
+.header .list ul {
+    display: flex;
+    gap: 30px;
+    color: white;
+    list-style-type: none;
+    text-decoration: none;
+
+}
+
+.header .list ul .investors a{
+    color: white;
+    background-color: #dd820b;
+    border-radius: 10px;
+    font-weight: 600;
+    width: 100px;
+    padding: 16px 32px;
+    text-align: center;
+    gap:10px ;
+    border: none;
+    font-size: 15px;
+    font-family: inter, sans-serif;
+}
+
+
+/* Header Section End */
+
+
+/* section 2 Start */
+
+.section2 {
+    display: flex;
+    gap: 10px;
+    margin-top: 80px;
+
+
+}
+
+.section2 img {
+    width: 500px;
+    border-radius: 5px;
+}
+
+.global h2 {
+    font-size: 54px;
+    color: rgb(6, 6, 108);
+    font-weight: 1200;
+    margin-bottom: 30px;
+    padding: 30px;
+    font-family: sans-serif;
+}
+.global p{
+    font-weight: 100;
+    margin-bottom: 30px;
+    margin-left: 10px;
+}
+.global .btn{
+    display: flex;
+    gap: 12px;
+    margin-top: 20pxS;
+}
+.gbutton{
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
+.gbutton{
+    background-color: blue ;
+    border: 1px;
+    color: white;
+}
+
+
+.global p {
+    font-size: 20px;
+    font-weight: 100px;
+    font-family: sans-serif;
+}
+
+/* Portfolio Section */
+
+.portfolio{
+    padding: 40px;
+}
+.portfolio h2 {
+    text-align: center;
+    font-size: 55px;
+    color: rgb(10, 10, 106);
+    padding: 50px;
+
+}
+
+.portfolio p {
+    text-align: center;
+    font-size: 20px;
+
+}
+
+.portfolio .list  {
+     display: flex;
+    justify-content: space-between;
+    padding: 130px;
+    list-style-type: none;
+    text-decoration: none;
+    gap: 12px;
+}
+
+.portfolio .list li a {
+    text-decoration: none;
+    border: 1px solid;
+    border-radius: 30px;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    padding: 8px 20px;
+
+
+   
+    
+}
+
+/* Ashrei Image Section */
+.ashrei img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 215px;
+    margin-top: 20px ;
+    margin-bottom: 15px;
+}
+
+/* Ashrei image end */
+
+/* Partners Section */
+.partners {
+    padding: 60px 40px;
+    background-color: #f9fafb;
+    text-align: center;
+
+
+}
+.partners h2{
+    font-size: 32px;
+    color: rgb(2, 2, 47);
+}
+.partners p{
+    font: 16px;
+    color: black;
+    margin-bottom: 40px;
+}
+.partners .persons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+}
+.partners .persons .cardss{
+    background-color: #ffff;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 320px;
+    padding: 20px;
+    box-shadow: 5px 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.partners .persons .cardss img {
+    width: 100%;
+    height: 240px;
+    border-radius: 12px;
+}
+.partners .persons .cardss h2{
+    font-size:18px ;
+    color: black;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.partners .persons .cardss h3{
+    font-size: 13px;
+    color: blue;
+    font-weight: 500;
+    margin-bottom: 12px;
+
+}
+.partners .persons .cardss p{
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+ .partners .persons .cardss button{
+  background-color:white;
+  color: #3b82f6;
+  border: 1px solid #bfdbfe;
+  border-color: #3b82f6;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 50%;
+  color: rgb(26, 26, 155);
+  height: 45px;
+ }
+
+
+/* Partners section End */
+
+
+/* Success Section */
+.success .top{
+    text-align: center;
+    
+}
+.success .top h2 {
+    text-align: center;
+    color: rgb(9, 9, 108);
+}
+.success .card-wrapper {
+    display: flex;
+    margin: 30px;
+    gap: 20px;
+}
+.success .top .card-desc p{
+    margin: 10px 0px 20x;
+    margin-top: 30px;
+}
+.success .card-wrapper .card .card-topcontent{
+    background-color: rgb(5, 5, 128);
+    padding: 20px;
+    color: white;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+.success .card-wrapper .card{
+    box-shadow: 0.5px 0.5px 0.5px 0.5px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+
+}
+.success .card-wrapper .card-desc .button button{
+    background-color: rgb(21, 21, 126);
+    margin-top: 20px;
+    color: white;
+    border-radius: 10px;
+    padding: 20px 20px;
+    border: none;
+    margin-left: 20px;
+    margin-bottom: 10px;
+
+}
+
+
+/* Success Section End */
+
+/* portfolio section */
+.portfolio .topcontent {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: rgb(14, 14, 122);
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.portfolio .persons {
+    display: flex;
+    gap: 30px;
+    margin: 50px;
+}
+
+.portfolio .persons .person .bob {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-color: white;
+    border-radius: 300px;
+    overflow: hidden;
+    margin-top: 30px;
+}
+.portfolio .persons .person .text h2{
+    font-size: 20px;
+    font-weight: 700px;
+    color: white;
+    margin: -30px;
+}
+.portfolio .persons .person .text p{
+font-size: 15px;
+font-weight: 500;
+}
+.portfolio .persons .person .text h3{
+font-weight: 400px;
+font-size: 14px;
+margin-bottom: 15px;
+}
+
+
+.portfolio .persons .bob img {
+    width: 90px;
+    margin: auto 10px;
+}
+
+.portfolio .persons .person {
+    box-shadow: 1px 1px 19px 5 gray;
+    /* gap: 30px; */
+    border-radius: 10px;
+    background-color: rgb(36, 36, 145);
+    color: white;
+    text-align: center;
+    width: 500px;
+    height: 300px;
+    margin: 40px;
+}
+
+.portfolio .previewbtn button {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    font-size: 18px;
+    border-radius: 6px;
+
+}
+.portfolio .previewbtn{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* portfolio section End  */
+
+
+/* Our Growth Approach Section */
+
+.oga h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: blue;
+    font-size: 25px;
+}
+
+.oga p {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.oga .growth{
+    display: flex;
+    background-color: white;
+    margin-bottom: 10px;
+    text-align: center;
+    
+    gap: 10px;
+    border-radius: 10px;
+}
+.oga .growth .circle{
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: #666 1px 8px 7px 8px;
+    width: 1890px;
+    padding-bottom: 30px;
+    margin-top: 30px;
+    
+    
+}
+.oga .growth .circle h2{
+    color: white;
+    background-color: rgb(5, 5, 67);
+    border-radius: 800px;
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+margin-top: 20px;
+    
+}
+.oga .growth .circle h3{
+    margin-top: 10px;
+}
+/* Our Growth Approach End */
+/* 
+Insights Section */
+
+.insights .news {
+    text-align: center;
+    margin-top: 50px;
+    color: blue;
+}
+
+.insights .cards {
+    display: flex;
+    justify-content: center;
+}
+.insights .cards .card{
+    
+}
+
+.insights .cards .card .people {
+    width: 100%;
+    margin: 10px;
+    margin-top: 30px;
+
+}
+
+.insights .cards {
+    background-color: white;
+    border-radius: 30px;
+    color: black;
+    font-family: sans-serif;
+    font-size: 15px;
+    text-align: left;
+}
+
+.insights .cards .card .date {
+    color: blue;
+}
+
+.insights .cards .card .article {
+    background-color: white(236, 210, 210);
+    border-radius: 8px;
+    border-color: #3b82f6;
+    text-decoration: none;
+    color: #3b82f6;
+    width: 130px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 20px;
+    margin: 100px;
+    align-items: center;
+}
+/* Insights section End */
+
+/* Footer Section End */
+
+.footer .content .logo img {
+    background-color: black;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.footer {
+    background-color: rgb(1, 1, 46);
+}
+
+.footer .content p {
+    margin-top: 30px;
+    font-size: 18px;
+    color: gainsboro;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.footer .content h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-family: sans-serif;
+    margin-left: 30px;
+}
+
+.footer .content .input input {
+    width: 300px;
+    height: 50px;
+    background: color #666;
+    border-radius: 12px;
+    font-size: 18px;
+    margin-left: 30px;
+    text-align: center;
+}
+
+.footer .content .input button {
+    width: 300px;
+    height: 50px;
+    background: color #666;
+    border-radius: 12px;
+    font-size: 18px;
+    margin-left: 30px;
+}
+
+/* Footer Section End */
