@@ -1,0 +1,275 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.portfolio .topcontent {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: rgb(14, 14, 122);
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.portfolio .persons {
+    display: flex;
+    gap: 30px;
+    margin: 50px;
+    /* box-shadow: 10px 10px 10px 10px rgb(28, 28, 62); */
+
+}
+
+.portfolio .persons .person .bob {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-color: white;
+    border-radius: 300px;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+
+.portfolio .persons .bob img {
+    width: 90px;
+    margin: auto 10px;
+
+
+
+}
+
+.portfolio .persons .person {
+    box-shadow: 10px 10px 10px 10px gray;
+    /* gap: 30px; */
+    border-radius: 10px;
+    background-color: rgb(36, 36, 145);
+    color: white;
+    text-align: center;
+    width: 500px;
+    height: 300px;
+    margin: 40px;
+    align-items: center;
+}
+
+.portfolio .persons .previewbtn {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 100px;
+    font-size: 18px;
+    border-radius: 6px;
+    display: flex;
+    align-self: flex-end;
+    gap: 8px;
+    align-items: end;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+
+}
+
+.oga h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: blue;
+    font-size: 25px;
+}
+
+.oga p {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.oga .growth{
+    display: flex;
+    background-color: white;
+    margin-bottom: 10px;
+    text-align: center;
+    
+    gap: 10px;
+    border-radius: 10px;
+}
+.oga .growth .circle{
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: #666 1px 8px 7px 8px;
+    width: 1890px;
+    padding-bottom: 30px;
+    margin-top: 30px;
+    
+    
+}
+.oga .growth .circle h2{
+    color: white;
+    background-color: rgb(5, 5, 67);
+    border-radius: 800px;
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+margin-top: 20px;
+    
+}
+.oga .growth .circle h3{
+    margin-top: 10px;
+}
+
+.insights .news {
+    text-align: center;
+    margin-top: 50px;
+    color: blue;
+}
+
+.insights .cards {
+    display: flex;
+}
+
+.insights .cards .card .people {
+    width: 100%;
+    margin: 10px;
+    margin-top: 30px;
+
+}
+
+.insights .cards {
+    background-color: white;
+    border-radius: 30px;
+    color: black;
+    font-family: sans-serif;
+    font-size: 15px;
+    text-align: left;
+}
+
+.insights .cards .card .date {
+    color: blue;
+}
+
+.insights .cards .card .article {
+    background-color: rgb(236, 210, 210);
+    border-radius: 8px;
+    width: 130px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 20px;
+    margin: 100px;
+    align-items: center;
+}
+
+.footer .content .logo img {
+    background-color: black;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.footer {
+    background-color: rgb(1, 1, 46);
+}
+
+.footer .content p {
+    margin-top: 30px;
+    font-size: 18px;
+    color: gainsboro;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.footer .content h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-family: sans-serif;
+    margin-left: 30px;
+}
+
+.footer .content .input input {
+    width: 300px;
+    height: 50px;
+    background: color #666;
+    border-radius: 12px;
+    font-size: 18px;
+    margin-left: 30px;
+}
+
+.footer .content .input button {
+    width: 300px;
+    height: 50px;
+    background: color #666;
+    border-radius: 12px;
+    font-size: 18px;
+    margin-left: 30px;
+}
+
+.strategic {
+    text-align: center;
+    margin: 50px;
+
+}
+
+.strategic .topc {
+    text-align: center;
+    font-size: 20px;
+    color: blue;
+}
+
+.strategic .topc p {
+    color: black;
+}
+
+.strategic .match {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.strategic .cardss .mycards {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    text-align: center;
+    margin-top: 30px;
+    height: 170px;
+}
+
+.strategic .cardss .btn {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 50px;
+    /* background-col/or: rgb(5, 5, 68); */
+    text-align: center;
+    padding: 40px;
+    /* background-color: blue; */
+    color: blue;
+
+}
+.strategic .cardss .btn button{
+    background-color: blue;
+}
+
+.strategic .cardss .flip {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    width: 250px;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: blue;
+    gap: 50px;
+}
